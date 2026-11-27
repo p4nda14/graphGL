@@ -60,7 +60,7 @@ float wave(std::array<float,2> pos, float time){
 ```
 Being sure to have two inputs to the function, both a 2d array of type `float` (this will be the position of the point the program is trying to calculate) and a float that corresponds to the elapsed time since the window was started.
 
-Next Fill the function with whatever calculations the mathematical function will perform.
+Next Fill the function with whatever calculations the mathematical function it will perform.
 ```cpp
 return 3 * sin(0.25 * sqrt(pow(pos[0],2)+pow(pos[1],2)) - time);
 ```
