@@ -33,7 +33,10 @@ void setMeshColor(float color[4]);
 
 | Parameter | Description |
 |-----------|-------------|
-| `float color[4]` | The RGBA values you want the mesh to be. Expects `{r, g, b, a}`. |
+| `float r` | Red Value 0-255 |
+| `float g` | Green Value 0-255 |
+| `float b` | Blue Value 0-255 |
+| `float a` | Alpha Value 0-100|
 
 ### `setBgColor`
 
@@ -43,14 +46,107 @@ void setBgColor(float color[4]);
 
 | Parameter | Description |
 |-----------|-------------|
-| `float color[4]` | The RGBA values you want the background to be. Expects `{r, g, b, a}`. |
-
+| `float r` | Red Value 0-255 |
+| `float g` | Green Value 0-255 |
+| `float b` | Blue Value 0-255 |
+| `float a` | Alpha Value 0-100|
 
 
 ## Installation
 
-  
+# Debian:
 
+1. Install dependencies:
+    ```bash
+    sudo apt update
+    sudo apt install build-essential cmake libglfw3-dev libgl1-mesa-dev
+    ```
+
+2. Clone the repo:
+    ```bash
+    git clone https://github.com/p4nda14/graphGL
+    cd graphGL
+    ```
+
+3. Build:
+    ```bash
+    mkdir build && cd build
+    cmake ..
+    make
+    install
+    ```
+
+# Arch:
+
+1. Install dependencies:
+    ```bash
+    sudo pacman -S --needed base-devel cmake glfw mesa
+    ```
+
+2. Clone repo:
+    ```bash
+    git clone https://github.com/p4nda14/graphGL
+    cd graphGL
+    ```
+
+3. Build:
+    ```bash
+    mkdir build && cd build
+    cmake ..
+    make
+    install
+    ```
+
+# macOS:
+
+1. Install CLI tools and Homebrew:
+    ```bash
+    xcode-select --install
+    ```
+
+2. Install dependencies:
+    ```bash
+    brew install cmake glfw
+    ```
+
+3. Clone repo:
+    ```bash
+    git clone https://github.com/p4nda14/graphGL
+    cd graphGL
+    ```
+
+4. build
+    ```bash
+    mkdir build && cd build
+    cd build
+    cmake ..
+    make
+    install
+    ```
+
+# Windows
+
+1. In the project folder add to CMakeLists.txt or if it doesn't exist create it and put this in:
+    ```cmake
+    cmake_minimum_required(VERSION 3.15)
+    project(myapp CXX)
+
+    include(FetchContent)
+    FetchContent_Declare(graphGL
+        GIT_REPOSITORY https://github.com/p4nda14/graphGL.git
+        GIT_TAG main)
+    set(GRAPHGL_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
+    FetchContent_MakeAvailable(graphGL)
+
+    add_executable(myapp main.cpp)
+    target_link_libraries(myapp PRIVATE graphGL)
+    ```
+2. include graphGL:
+    ```Cpp
+    #include <graphGL/graphGL.hpp>
+    ```
+3. Run
+    When ran in Visual Studio, everything installs then runs
 ## Example
 
 Create a function that returns a `float` in this example it will be called "wave"

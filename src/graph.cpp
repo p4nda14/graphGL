@@ -218,25 +218,25 @@ void update_z(std::vector<std::vector<float>>& zmat, bool mt){
 //----------------------Public Functions-------------------------------------
 
 void setMeshColor(float r, float g, float b, float a){
-    if (r > 256.0f){
-        std::cout << "ERROR: Red value is greater than 256 :: Colors must be within 0-256" << "\n";
+    if (r > 255.0f){
+        std::cout << "ERROR: Red value is greater than 255 :: Colors must be within 0-255" << "\n";
         return;
     }
-    if (g > 256.0f){
-        std::cout << "ERROR: Green value is greater than 256 :: Colors must be within 0-256" << "\n";
+    if (g > 255.0f){
+        std::cout << "ERROR: Green value is greater than 255 :: Colors must be within 0-255" << "\n";
         return;
     }
-    if (b > 256.0f){
-        std::cout << "ERROR: Blue value is greater than 256 :: Colors must be within 0-256" << "\n";
+    if (b > 255.0f){
+        std::cout << "ERROR: Blue value is greater than 255 :: Colors must be within 0-255" << "\n";
         return;
     }
     if (a > 100.0f){
-        std::cout << "ERROR: Alpha value is greater than 256 :: Alpha must be within 0-100" <<"\n";
+        std::cout << "ERROR: Alpha value is greater than 100 :: Alpha must be within 0-100" <<"\n";
         return;
     }
-    r = r/256;
-    g = g/256;
-    b = b/256;
+    r = r/255;
+    g = g/255;
+    b = b/255;
     a = a/100;
     meshColor[0] = r;
     meshColor[1] = g;
@@ -245,25 +245,25 @@ void setMeshColor(float r, float g, float b, float a){
 }
 
 void setBgColor(float r, float g, float b, float a){
-    if (r > 256.0f){
-        std::cout << "GRAPHGL_ERROR: Red value is greater than 256 :: Colors must be within 0-256" << "\n";
+    if (r > 255.0f){
+        std::cout << "GRAPHGL_ERROR: Red value is greater than 255 :: Colors must be within 0-255" << "\n";
         return;
     }
-    if (g > 256.0f){
-        std::cout << "GRAPHGL_ERROR: Green value is greater than 256 :: Colors must be within 0-256" << "\n";
+    if (g > 255.0f){
+        std::cout << "GRAPHGL_ERROR: Green value is greater than 255 :: Colors must be within 0-255" << "\n";
         return;
     }
-    if (b > 256.0f){
-        std::cout << "GRAPHGL_ERROR: Blue value is greater than 256 :: Colors must be within 0-256" << "\n";
+    if (b > 255.0f){
+        std::cout << "GRAPHGL_ERROR: Blue value is greater than 255 :: Colors must be within 0-255" << "\n";
         return;
     }
     if (a > 100.0f){
-        std::cout << "GRAPHGL_ERROR: Alpha value is greater than 256 :: Alpha must be within 0-100" <<"\n";
+        std::cout << "GRAPHGL_ERROR: Alpha value is greater than 100 :: Alpha must be within 0-100" <<"\n";
         return;
     }
-    r = r/256;
-    g = g/256;
-    b = b/256;
+    r = r/255;
+    g = g/255;
+    b = b/255;
     a = a/100;
     bgColor[0] = r;
     bgColor[1] = g;
