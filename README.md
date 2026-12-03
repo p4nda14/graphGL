@@ -145,8 +145,7 @@ void setBgColor(float color[4]);
     ```Cpp
     #include <graphGL/graphGL.hpp>
     ```
-3. Run\n
-    When ran in Visual Studio, everything installs then runs
+3. When ran in Visual Studio, everything installs then runs
 ## Example
 
 Create a function that returns a `float` in this example it will be called "wave"
