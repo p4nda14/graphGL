@@ -46,7 +46,7 @@ bool zRangeSet;
 
 // SHADERS SOURCE CODE
 const char *vertexShaderSource =
-    "#version 460 core\n"
+    "#version 330 core\n"
     "layout (location = 0) in vec3 aPos;\n"
     "layout (location = 1) in vec4 aColor;\n"
     "\n"
@@ -100,7 +100,7 @@ const char *vertexShaderSourceWire =
     "} \n";
 
 const char *fragmentShaderSourceWire =
-    "#version 460 core\n"
+    "#version 330 core\n"
     "out vec4 FragColor;\n"
     "in vec4 color;\n"
     "void main(){\n"
