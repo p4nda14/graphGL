@@ -52,9 +52,9 @@ void setBgColor(float color[4]);
 | `float a` | Alpha Value 0-100|
 
 
-## Installation
+# Installation
 
-# Debian:
+### Debian:
 
 1. Install dependencies:
     ```bash
@@ -76,7 +76,7 @@ void setBgColor(float color[4]);
     install
     ```
 
-# Arch:
+### Arch:
 
 1. Install dependencies:
     ```bash
@@ -97,7 +97,7 @@ void setBgColor(float color[4]);
     install
     ```
 
-# macOS:
+### macOS:
 
 1. Install CLI tools and Homebrew:
     ```bash
@@ -124,7 +124,7 @@ void setBgColor(float color[4]);
     install
     ```
 
-# Windows
+### Windows
 
 1. In the project folder add to CMakeLists.txt or if it doesn't exist create it and put this in:
     ```cmake
@@ -145,7 +145,7 @@ void setBgColor(float color[4]);
     ```Cpp
     #include <graphGL/graphGL.hpp>
     ```
-3. Run
+3. Run\n
     When ran in Visual Studio, everything installs then runs
 ## Example
 
