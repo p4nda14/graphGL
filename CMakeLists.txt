@@ -32,17 +32,6 @@ set_target_properties(graphGL PROPERTIES
 )
 
 
-option(GRAPHGL_RUN_PREPROCESSOR "Run shader preprocessor (dev only)" OFF)
-
-if(GRAPHGL_RUN_PREPROCESSOR)
-    find_package(Python3 REQUIRED COMPONENTS Interpreter)
-    add_custom_target(run_preprocessor ALL
-        COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/includeLibs/includeShader/main.py
-        WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
-    )
-    add_dependencies(graphGL run_preprocessor)
-endif()
-
 install(TARGETS graphGL
     EXPORT graphGLTargets
     ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR}
