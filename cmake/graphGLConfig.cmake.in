@@ -1,0 +1,8 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+
+find_dependency(glfw3 3.3)
+
+include("${CMAKE_CURRENT_LIST_DIR}/graphGLTargets.cmake")
+check_required_components(graphGL)
