@@ -18,7 +18,7 @@ void visualize(float (*zValues) (std::array<float, 2>, float t), std::array<floa
 
 | Parameter | Description |
 |-----------|-------------|
-| `float (*zValues) (std::array<float, 2>, float t)` | A function that returns the mathematical function's dependent variable. The program will try to pass a `std::array<float, 2>` to this function, corresponding to the x and y positions in the mesh, and a `float` corresponding to the time elapsed. |
+| `float (*zValues) (std::array<float, 2>, float t)` | Pointer to a function that returns the mathematical function's dependent variable. The program will try to pass a `std::array<float, 2>` to this function, corresponding to the x and y positions in the mesh, and a `float` corresponding to the time elapsed. |
 | `std::array<float, 2> domain` | X values you want to show. Expects `{minXValue, maxXValue}`. |
 | `std::array<float, 2> range` | Y values you want to show. Expects `{minYValue, maxYValue}`. |
 | `float prec` | The number of individual points to calculate. Should be a value that can be turned into an `int`. |
